@@ -1,0 +1,11 @@
+Model Information:
+* title:	CC0 - Pencil
+* source:	https://sketchfab.com/3d-models/cc0-pencil-cb1b27db90eb469eb845017bb300b5d3
+* author:	plaggy (https://sketchfab.com/plaggy)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "CC0 - Pencil" (https://sketchfab.com/3d-models/cc0-pencil-cb1b27db90eb469eb845017bb300b5d3) by plaggy (https://sketchfab.com/plaggy) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
